@@ -1,0 +1,33 @@
+{
+  "title": "IdentitySentinel Hybrid Identity & ITDR Operations Dashboard",
+  "description": "Tenant-scoped Splunk dashboard monitoring AD, Entra ID, AWS IAM, EDR/NDR, and simulated ICS/OT identity telemetry.",
+  "inputs": {
+    "input_tenant": {
+      "type": "input.dropdown",
+      "options": { "token": "tenant_id", "defaultValue": "*" },
+      "title": "Tenant Scope"
+    },
+    "input_source_mode": {
+      "type": "input.dropdown",
+      "options": { "token": "source_mode", "defaultValue": "*" },
+      "title": "Provenance (synthetic_fixture | authorised_lab)"
+    }
+  },
+  "visualizations": {
+    "viz_failed_then_success": {
+      "type": "splunk.table",
+      "title": "ITDR-001: Brute-Force Followed by Success (15m Window)",
+      "dataSources": { "primary": "ds_itdr_001" }
+    },
+    "viz_priv_group_adds": {
+      "type": "splunk.table",
+      "title": "ITDR-002: Tier-0 Privileged Group Additions",
+      "dataSources": { "primary": "ds_itdr_002" }
+    },
+    "viz_ics_conduit_jumps": {
+      "type": "splunk.table",
+      "title": "ICS-ITDR-001: Purdue Level 3.5 -> Level 2 Vendor Jumps Outside Window",
+      "dataSources": { "primary": "ds_ics_001" }
+    }
+  }
+}

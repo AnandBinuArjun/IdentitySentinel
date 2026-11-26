@@ -1,0 +1,54 @@
+[
+  {
+    "provider": "aws",
+    "source_mode": "synthetic_fixture",
+    "external_id": "arn:aws:iam::123456789012:role/OrganizationAccountAccessRole",
+    "principal_name": "OrganizationAccountAccessRole",
+    "display_name": "AWS Sandbox Admin Role (Wildcard)",
+    "identity_type": "iam_role",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier0",
+    "mfa_enrolled": null,
+    "legacy_auth_allowed": false,
+    "last_activity_at": "2026-11-26T08:00:00Z",
+    "owner_id": "cloud-arch@identitysentinel.test",
+    "department": "Cloud Platform",
+    "raw_attributes": {
+      "trustPolicyExternalIdRequired": false,
+      "trustPolicyMfaRequired": false,
+      "trustedPrincipals": [
+        "arn:aws:iam::123456789012:root",
+        "arn:aws:iam::999888777666:root"
+      ],
+      "wildcardActions": [
+        "*:*"
+      ]
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "aws",
+    "source_mode": "synthetic_fixture",
+    "external_id": "arn:aws:iam::123456789012:user/ci-deployer-bot",
+    "principal_name": "ci-deployer-bot",
+    "display_name": "Legacy Static IAM Deployer User",
+    "identity_type": "iam_user",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier1",
+    "mfa_enrolled": false,
+    "legacy_auth_allowed": true,
+    "last_activity_at": "2026-08-20T12:00:00Z",
+    "owner_id": null,
+    "department": "Release Engineering",
+    "raw_attributes": {
+      "accessKeyAgeDays": 240,
+      "consolePasswordEnabled": true,
+      "attachedPolicies": [
+        "AdministratorAccess"
+      ]
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  }
+]

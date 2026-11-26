@@ -1,0 +1,26 @@
+# Versioned Simulated ICS / OT Identity Security Rules (ATT&CK for ICS v15)
+# Safety Note: No live PLC/SCADA connections. All remediations require human Plant Operations Supervisor sign-off.
+rules:
+  - id: ICS-001
+    version: "1.0.0"
+    name: OT Purdue Level 2 Shared HMI Operator Account Without Individual Attribution
+    category: ics_posture
+    severity: high
+    mitre_framework: ATT&CK for ICS v15
+    mitre_technique: T0859 (Valid Accounts)
+    availability_constraint: 24x7_CONTINUOUS_PROCESS_NO_AUTO_LOCKOUT
+  - id: ICS-002
+    version: "1.0.0"
+    name: OT Level 3.5 DMZ Vendor Persistent Conduit Without Maintenance Window Gate
+    category: ics_posture
+    severity: critical
+    mitre_framework: ATT&CK for ICS v15
+    mitre_technique: T0886 (Remote Services)
+  - id: ICS-ITDR-001
+    version: "1.0.0"
+    name: OT Purdue Level 3.5 -> Level 2 Vendor Engineering Jump Outside Approved Maintenance Window
+    category: ics_itdr
+    severity: critical
+    mitre_framework: ATT&CK for ICS v15
+    mitre_technique: T0886 / T0859
+    requires_plant_supervisor_signoff: true

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0B1220;
+  --bg-surface: #142033;
+  --text-primary: #F1F5F9;
+  --text-muted: #A7B6CA;
+  --accent-cyan: #38BDF8;
+  --sev-critical: #F87171;
+  --sev-warning: #FBBF24;
+  --sev-success: #4ADE80;
+}
+
+body {
+  background-color: #0B1220;
+  color: #F1F5F9;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+/* Visible WCAG 2.2 AA Keyboard Focus Ring */
+*:focus-visible {
+  outline: 2px solid #38BDF8;
+  outline-offset: 2px;
+}

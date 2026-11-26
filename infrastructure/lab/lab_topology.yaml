@@ -1,0 +1,23 @@
+# Authorised Lab Verification Checklist & Safe Exercises
+# Follow LAB.md strictly. Never connect to employer/customer environments.
+
+lab_network:
+  subnet: "10.77.0.0/24"
+  inbound_internet: false
+  hosts:
+    - hostname: "dc01.identitysentinel.test"
+      ip: "10.77.0.10"
+      role: "Windows Server 2022 Evaluation AD DS + LDAPS CA"
+    - hostname: "ws01.identitysentinel.test"
+      ip: "10.77.0.20"
+      role: "Domain-Joined Workstation + Wazuh Agent"
+    - hostname: "connector01.identitysentinel.test"
+      ip: "10.77.0.30"
+      role: "Linux Read-Only Connector Worker + Zeek Sensor"
+
+required_Windows_audit_subcategories:
+  - "Audit Credential Validation (4776)"
+  - "Audit Kerberos Authentication Service (4768)"
+  - "Audit Kerberos Service Ticket Operations (4769)"
+  - "Audit Logon / Logoff (4624, 4625)"
+  - "Audit Security Group Management (4728, 4732, 4756)"

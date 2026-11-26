@@ -1,0 +1,11 @@
+# Agent operating contract
+- Read PRD.md, architecture.md, design.md and LAB.md before coding. Maintain requirements traceability and ADRs.
+- Work incrementally: plan, implement, test, review, document. Do not mark incomplete features complete. No fabricated screenshots, test counts, telemetry or integrations.
+- Use only owned/explicitly authorised lab tenants and hosts. Never discover or connect to external environments automatically. No credential theft, exploitation, persistence or bypass tooling.
+- Default to synthetic fixtures and read-only adapters. All live writes require explicit lab enablement, scoped target allowlist, separate credentials, dry-run, independent approval and verification. Never auto-approve or silently retry destructive writes.
+- Never commit secrets, real directory exports, tokens, personal data or certificates with private keys. Use secret manager or local ignored files; redact logs.
+- Validate provider data as untrusted; prevent SSRF, injection, IDOR, XSS, CSRF and cross-tenant leakage. Parameterised SQL only. Enforce permissions server-side.
+- Use typed interfaces, migrations, structured logs, deterministic tests, linting and dependency locks. Pin compatible supported versions after checking official docs.
+- Every module must include unit/integration tests, negative authorisation tests, error states and documentation. Run checks before claiming success.
+- Do not install paid services, provision cloud resources, change identity policies or publish repositories without explicit user approval. Document costs and teardown.
+- Preserve existing work; no destructive git commands. Report blockers, licence dependencies and unsupported API capabilities. Do not claim enterprise product equivalence.

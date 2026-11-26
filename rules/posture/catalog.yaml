@@ -1,0 +1,70 @@
+# Versioned Posture, Conditional Access, PAM, and IGA Rule Catalog
+rules:
+  - id: POS-001
+    version: "1.2.0"
+    name: Privileged Account Phishing-Resistant MFA Evidence
+    category: posture
+    severity: critical
+    mitre_technique: T1078
+    unknown_on_missing_scope: AuditLog.Read.All
+  - id: POS-002
+    version: "1.1.0"
+    name: Dormant Active Account Detection (>90 Days)
+    category: posture
+    severity: high
+    mitre_technique: T1078.003
+  - id: POS-003
+    version: "1.0.0"
+    name: Legacy Authentication Protocol Allowed (NTLM/Basic/SimpleBind)
+    category: posture
+    severity: high
+    mitre_technique: T1110
+  - id: POS-004
+    version: "1.3.0"
+    name: AD Privileged Service Account Kerberoasting & Static Password Exposure
+    category: posture
+    severity: critical
+    mitre_technique: T1558.003
+  - id: POS-005
+    version: "1.0.0"
+    name: Orphaned Privileged Identity Without Assigned Governance Owner
+    category: iga
+    severity: high
+    mitre_technique: T1078
+  - id: POS-006
+    version: "1.1.0"
+    name: Over-Privileged Entra Service Principal with Long-Lived Password Secret
+    category: posture
+    severity: critical
+    mitre_technique: T1098.001
+  - id: POS-007
+    version: "1.2.0"
+    name: AWS IAM Role Wildcard Privilege & Cross-Account Trust Without ExternalId
+    category: posture
+    severity: critical
+    mitre_technique: T1078.004
+  - id: POS-008
+    version: "1.0.0"
+    name: AWS IAM Static Access Key Exceeds 90-Day Rotation Policy
+    category: posture
+    severity: high
+    mitre_technique: T1552.001
+  - id: CA-001
+    version: "1.1.0"
+    name: Conditional Access Phishing-Resistant Admin Policy Enforcement
+    category: conditional_access
+    severity: high
+    mitre_technique: T1556
+    unknown_on_missing_scope: Policy.Read.All
+  - id: CA-002
+    version: "1.0.0"
+    name: Conditional Access Break-Glass & Exclusion Audit
+    category: conditional_access
+    severity: medium
+    mitre_technique: T1078.004
+  - id: PAM-001
+    version: "1.0.0"
+    name: Standing Zero-Expiry Tier-0 Administrative Privilege
+    category: pam
+    severity: high
+    mitre_technique: T1078

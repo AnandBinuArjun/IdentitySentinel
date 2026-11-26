@@ -1,0 +1,76 @@
+[
+  {
+    "provider": "entra",
+    "source_mode": "synthetic_fixture",
+    "external_id": "entra-usr-8801-globaladmin",
+    "principal_name": "ga.breakglass01@identitysentinel.onmicrosoft.com",
+    "display_name": "Emergency Break-Glass Account 01",
+    "identity_type": "user",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier0",
+    "mfa_enrolled": true,
+    "legacy_auth_allowed": false,
+    "last_activity_at": "2026-11-01T12:00:00Z",
+    "owner_id": "ciso-office@identitysentinel.test",
+    "department": "Security Engineering",
+    "raw_attributes": {
+      "userType": "Member",
+      "fido2Registered": true,
+      "excludedFromCA": [
+        "CA-002-Block-Legacy-Auth"
+      ],
+      "assignedPlan": "Entra_ID_P2_Eval"
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "entra",
+    "source_mode": "synthetic_fixture",
+    "external_id": "entra-usr-8802-cloudadmin",
+    "principal_name": "devon.kerr@identitysentinel.onmicrosoft.com",
+    "display_name": "Devon Kerr (Cloud Identity Engineer)",
+    "identity_type": "user",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier1",
+    "mfa_enrolled": false,
+    "legacy_auth_allowed": true,
+    "last_activity_at": "2026-11-26T11:00:00Z",
+    "owner_id": "iam-lead@identitysentinel.test",
+    "department": "Identity Engineering",
+    "raw_attributes": {
+      "userType": "Member",
+      "caCoverage": "REPORT_ONLY",
+      "standingGlobalAdmin": true
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "entra",
+    "source_mode": "synthetic_fixture",
+    "external_id": "entra-sp-9901-cicd-sync",
+    "principal_name": "spn://entra-directory-Automation-prod",
+    "display_name": "Directory Automation Service Principal",
+    "identity_type": "service_principal",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier0",
+    "mfa_enrolled": null,
+    "legacy_auth_allowed": false,
+    "last_activity_at": "2026-11-26T11:25:00Z",
+    "owner_id": null,
+    "department": "Platform DevOps",
+    "raw_attributes": {
+      "appId": "4491820a-112b-4c9e-9901-abcdef123456",
+      "credentialType": "client_secret",
+      "secretExpiryDays": 730,
+      "clientSecretCount": 3,
+      "appRolePermissions": [
+        "Directory.ReadWrite.All",
+        "RoleManagement.ReadWrite.Directory"
+      ]
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  }
+]

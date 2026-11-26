@@ -1,0 +1,251 @@
+[
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4625",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4625-bf-1",
+    "actor_id": "elena.rostova@identitysentinel.test",
+    "actor_display": "Elena Rostova (Finance Analyst)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "login",
+    "outcome": "failure",
+    "ip_address": "10.77.0.214",
+    "device_id": "UNKNOWN-WORKSTATION-99",
+    "auth_protocol": "NTLM_V2",
+    "observed_at": "2026-11-26T11:36:00Z",
+    "redacted_payload": {
+      "winEventId": 4625,
+      "subStatus": "0xC000006A",
+      "logonType": 3
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4625",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4625-bf-2",
+    "actor_id": "elena.rostova@identitysentinel.test",
+    "actor_display": "Elena Rostova (Finance Analyst)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "login",
+    "outcome": "failure",
+    "ip_address": "10.77.0.214",
+    "device_id": "UNKNOWN-WORKSTATION-99",
+    "auth_protocol": "NTLM_V2",
+    "observed_at": "2026-11-26T11:37:00Z",
+    "redacted_payload": {
+      "winEventId": 4625,
+      "subStatus": "0xC000006A",
+      "logonType": 3
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4625",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4625-bf-3",
+    "actor_id": "elena.rostova@identitysentinel.test",
+    "actor_display": "Elena Rostova (Finance Analyst)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "login",
+    "outcome": "failure",
+    "ip_address": "10.77.0.214",
+    "device_id": "UNKNOWN-WORKSTATION-99",
+    "auth_protocol": "NTLM_V2",
+    "observed_at": "2026-11-26T11:38:00Z",
+    "redacted_payload": {
+      "winEventId": 4625,
+      "subStatus": "0xC000006A",
+      "logonType": 3
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4625",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4625-bf-4",
+    "actor_id": "elena.rostova@identitysentinel.test",
+    "actor_display": "Elena Rostova (Finance Analyst)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "login",
+    "outcome": "failure",
+    "ip_address": "10.77.0.214",
+    "device_id": "UNKNOWN-WORKSTATION-99",
+    "auth_protocol": "NTLM_V2",
+    "observed_at": "2026-11-26T11:39:00Z",
+    "redacted_payload": {
+      "winEventId": 4625,
+      "subStatus": "0xC000006A",
+      "logonType": 3
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4625",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4625-bf-5",
+    "actor_id": "elena.rostova@identitysentinel.test",
+    "actor_display": "Elena Rostova (Finance Analyst)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "login",
+    "outcome": "failure",
+    "ip_address": "10.77.0.214",
+    "device_id": "UNKNOWN-WORKSTATION-99",
+    "auth_protocol": "NTLM_V2",
+    "observed_at": "2026-11-26T11:40:00Z",
+    "redacted_payload": {
+      "winEventId": 4625,
+      "subStatus": "0xC000006A",
+      "logonType": 3
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4624",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4624-bf-success",
+    "actor_id": "elena.rostova@identitysentinel.test",
+    "actor_display": "Elena Rostova (Finance Analyst)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "login",
+    "outcome": "success",
+    "ip_address": "10.77.0.214",
+    "device_id": "UNKNOWN-WORKSTATION-99",
+    "auth_protocol": "NTLM_V2",
+    "observed_at": "2026-11-26T11:41:00Z",
+    "redacted_payload": {
+      "winEventId": 4624,
+      "logonType": 3,
+      "authPackage": "NTLM"
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4728",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-4728-priv-add-01",
+    "actor_id": "svc.backup.exec@identitysentinel.test",
+    "actor_display": "Legacy Backup Service Account",
+    "target_id": "elena.rostova@identitysentinel.test",
+    "target_display": "Domain Admins <- elena.rostova",
+    "action": "privileged_group_add",
+    "outcome": "success",
+    "ip_address": "10.77.0.45",
+    "device_id": "WS01.identitysentinel.test",
+    "auth_protocol": "Kerberos",
+    "observed_at": "2026-11-26T11:46:00Z",
+    "redacted_payload": {
+      "winEventId": 4728,
+      "groupName": "Domain Admins",
+      "groupSid": "S-1-5-21-384920192-512"
+    }
+  },
+  {
+    "provider": "entra",
+    "source_type": "entra_directory_audit",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "entra-ev-cred-add-901",
+    "actor_id": "devon.kerr@identitysentinel.onmicrosoft.com",
+    "actor_display": "Devon Kerr (Cloud Identity Engineer)",
+    "target_id": "spn://entra-directory-Automation-prod",
+    "target_display": "Directory Automation Service Principal",
+    "action": "app_credential_added",
+    "outcome": "success",
+    "ip_address": "198.51.100.42",
+    "device_id": "UNMANAGED-MACOS-14",
+    "auth_protocol": "OIDC_REST",
+    "observed_at": "2026-11-26T11:48:00Z",
+    "redacted_payload": {
+      "activityDisplayName": "Update application - Certificates and secrets management",
+      "keyType": "Password"
+    }
+  },
+  {
+    "provider": "entra",
+    "source_type": "entra_directory_audit",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "entra-ev-ca-weaken-902",
+    "actor_id": "devon.kerr@identitysentinel.onmicrosoft.com",
+    "actor_display": "Devon Kerr (Cloud Identity Engineer)",
+    "target_id": "CA-001-Require-Phishing-Resistant-MFA-Admins",
+    "target_display": "CA-001-Require-Phishing-Resistant-MFA-Admins",
+    "action": "conditional_access_policy_weakened",
+    "outcome": "success",
+    "ip_address": "198.51.100.42",
+    "device_id": "UNMANAGED-MACOS-14",
+    "auth_protocol": "OIDC_REST",
+    "observed_at": "2026-11-26T11:50:00Z",
+    "redacted_payload": {
+      "oldState": "enabled",
+      "newState": "enabledForReportingButNotEnforced"
+    }
+  },
+  {
+    "provider": "ad",
+    "source_type": "windows_security_4624",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ad-ev-dormant-wake-701",
+    "actor_id": "dormant.contractor09@identitysentinel.test",
+    "actor_display": "Former Contractor 09 (Dormant)",
+    "target_id": "DC01$@identitysentinel.test",
+    "target_display": "DC01 Domain Controller",
+    "action": "dormant_account_login",
+    "outcome": "success",
+    "ip_address": "10.77.0.250",
+    "device_id": "VPN-POOL-NODE-11",
+    "auth_protocol": "LDAP_SIMPLE_BIND_LEGACY",
+    "observed_at": "2026-11-26T11:52:00Z",
+    "redacted_payload": {
+      "dormantDaysPrior": 145,
+      "legacyProtocol": true
+    }
+  },
+  {
+    "provider": "aws",
+    "source_type": "cloudtrail_sts",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "aws-ct-assumerole-301",
+    "actor_id": "arn:aws:iam::999888777666:root",
+    "actor_display": "External Partner Account Root",
+    "target_id": "arn:aws:iam::123456789012:role/OrganizationAccountAccessRole",
+    "target_display": "OrganizationAccountAccessRole",
+    "action": "sts_assume_role_no_mfa",
+    "outcome": "success",
+    "ip_address": "203.0.113.88",
+    "device_id": "aws-cli/2.15",
+    "auth_protocol": "AWS_SIGV4",
+    "observed_at": "2026-11-26T11:54:00Z",
+    "redacted_payload": {
+      "mfaAuthenticated": "false",
+      "externalIdProvided": false
+    }
+  },
+  {
+    "provider": "ics",
+    "source_type": "ot_conduit_gateway_log",
+    "source_mode": "synthetic_fixture",
+    "provider_event_id": "ics-ev-vendor-jump-501",
+    "actor_id": "vendor.siemens.sim@dmz-jump.identitysentinel.test",
+    "actor_display": "Remote Turbine Maintenance Vendor (Purdue Level 3.5 DMZ)",
+    "target_id": "OT-Zone-Substation-L2-EWS01",
+    "target_display": "Purdue Level 2 Engineering Workstation EWS01",
+    "action": "ot_unapproved_maintenance_jump",
+    "outcome": "success",
+    "ip_address": "172.16.35.90",
+    "device_id": "DMZ-JUMP-CONDUIT-01",
+    "auth_protocol": "RDP_NLA_DISABLED",
+    "observed_at": "2026-11-26T11:56:00Z",
+    "redacted_payload": {
+      "purdueSource": "Level 3.5",
+      "purdueTarget": "Level 2",
+      "changeWindowActive": false,
+      "safetySystemTag": "SIS-TURBINE-02"
+    }
+  }
+]

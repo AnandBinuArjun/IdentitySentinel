@@ -1,0 +1,44 @@
+# Versioned ITDR Detection Rules (ATT&CK Enterprise v15)
+rules:
+  - id: ITDR-001
+    version: "1.2.0"
+    name: Brute-Force Authentication Sequence (>=5 failures in 15m) Followed by Success
+    severity: high
+    mitre_tactic: Credential Access / Initial Access
+    mitre_technique: T1110 / T1078
+  - id: ITDR-002
+    version: "1.1.0"
+    name: Direct Tier-0 Privileged Group Addition Outside PAM Workflow (Event 4728/4732)
+    severity: critical
+    mitre_tactic: Persistence / Privilege Escalation
+    mitre_technique: T1098
+  - id: ITDR-003
+    version: "1.0.0"
+    name: New Client Secret Credential Added to Privileged Entra Service Principal
+    severity: critical
+    mitre_tactic: Persistence
+    mitre_technique: T1098.001
+  - id: ITDR-004
+    version: "1.0.0"
+    name: Conditional Access Policy Weakened to Report-Only or Disabled
+    severity: high
+    mitre_tactic: Defense Evasion
+    mitre_technique: T1556
+  - id: ITDR-005
+    version: "1.0.0"
+    name: Dormant Account Reactivation via Legacy LDAP Simple Bind
+    severity: high
+    mitre_tactic: Initial Access
+    mitre_technique: T1078.003
+  - id: ITDR-006
+    version: "1.1.0"
+    name: External AWS Root Principal Assumed Admin Role Without MFA
+    severity: critical
+    mitre_tactic: Privilege Escalation / Lateral Movement
+    mitre_technique: T1078.004
+  - id: ITDR-007
+    version: "1.0.0"
+    name: Wazuh EDR & Zeek NDR Correlated Service Account RC4 Ticket & Workstation Logon
+    severity: high
+    mitre_tactic: Credential Access / Lateral Movement
+    mitre_technique: T1558.003

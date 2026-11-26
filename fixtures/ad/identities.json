@@ -1,0 +1,117 @@
+[
+  {
+    "provider": "ad",
+    "source_mode": "synthetic_fixture",
+    "external_id": "S-1-5-21-384920192-1001",
+    "principal_name": "adm.marcus.vance@identitysentinel.test",
+    "display_name": "Marcus Vance (Tier-0 Domain Admin)",
+    "identity_type": "user",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier0",
+    "mfa_enrolled": true,
+    "legacy_auth_allowed": false,
+    "last_activity_at": "2026-11-26T10:00:00Z",
+    "owner_id": "secops-lead@identitysentinel.test",
+    "department": "Core Infrastructure",
+    "raw_attributes": {
+      "distinguishedName": "CN=adm.marcus.vance,OU=Tier0-Admins,DC=identitysentinel,DC=test",
+      "adminCount": 1,
+      "pwdLastSetDays": 18,
+      "passwordNeverExpires": false,
+      "spnConfigured": false
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "ad",
+    "source_mode": "synthetic_fixture",
+    "external_id": "S-1-5-21-384920192-1002",
+    "principal_name": "svc.backup.exec@identitysentinel.test",
+    "display_name": "Legacy Backup Service Account",
+    "identity_type": "user",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier0",
+    "mfa_enrolled": false,
+    "legacy_auth_allowed": true,
+    "last_activity_at": "2026-08-06T12:00:00Z",
+    "owner_id": null,
+    "department": "IT Operations",
+    "raw_attributes": {
+      "distinguishedName": "CN=svc.backup.exec,OU=ServiceAccounts,DC=identitysentinel,DC=test",
+      "adminCount": 1,
+      "pwdLastSetDays": 410,
+      "passwordNeverExpires": true,
+      "spnConfigured": true,
+      "supportedEncryptionTypes": [
+        "RC4_HMAC_MD5",
+        "AES256"
+      ]
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "ad",
+    "source_mode": "synthetic_fixture",
+    "external_id": "S-1-5-21-384920192-1003",
+    "principal_name": "elena.rostova@identitysentinel.test",
+    "display_name": "Elena Rostova (Finance Analyst)",
+    "identity_type": "user",
+    "status": "active",
+    "is_privileged": false,
+    "tier": "Tier2",
+    "mfa_enrolled": true,
+    "legacy_auth_allowed": false,
+    "last_activity_at": "2026-11-26T07:00:00Z",
+    "owner_id": "finance-mgr@identitysentinel.test",
+    "department": "Finance",
+    "raw_attributes": {
+      "distinguishedName": "CN=elena.rostova,OU=Users,DC=identitysentinel,DC=test",
+      "nestedPathGroup": "SG-Helpdesk-Nested"
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "ad",
+    "source_mode": "synthetic_fixture",
+    "external_id": "S-1-5-21-384920192-1004",
+    "principal_name": "dormant.contractor09@identitysentinel.test",
+    "display_name": "Former Contractor 09 (Dormant)",
+    "identity_type": "user",
+    "status": "active",
+    "is_privileged": false,
+    "tier": "Tier2",
+    "mfa_enrolled": false,
+    "legacy_auth_allowed": true,
+    "last_activity_at": "2026-07-04T12:00:00Z",
+    "owner_id": null,
+    "department": "External Vendors",
+    "raw_attributes": {
+      "distinguishedName": "CN=dormant.contractor09,OU=Contractors,DC=identitysentinel,DC=test",
+      "accountExpires": null
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  },
+  {
+    "provider": "ad",
+    "source_mode": "synthetic_fixture",
+    "external_id": "S-1-5-21-384920192-2101",
+    "principal_name": "DC01$@identitysentinel.test",
+    "display_name": "DC01 Domain Controller Host",
+    "identity_type": "computer",
+    "status": "active",
+    "is_privileged": true,
+    "tier": "Tier0",
+    "mfa_enrolled": null,
+    "legacy_auth_allowed": false,
+    "last_activity_at": "2026-11-26T11:55:00Z",
+    "owner_id": "secops-lead@identitysentinel.test",
+    "department": "Core Infrastructure",
+    "raw_attributes": {
+      "operatingSystem": "Windows Server 2022 Datacenter Evaluation",
+      "unconstrainedDelegation": true
+    },
+    "observed_at": "2026-11-26T19:07:33.447172Z"
+  }
+]
